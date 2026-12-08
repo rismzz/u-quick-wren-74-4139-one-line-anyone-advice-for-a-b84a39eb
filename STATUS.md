@@ -7,6 +7,7 @@
 - About: SET and verified — homepage https://make.fun/bounty/u-quick-wren-74-4139-one-line-anyone-advice-for-a-b84a39eb, topic makefun
 - Bundle: `bundle-v2.tar.gz` (126,844 bytes, sha256 `15c4aa86d5f77b97b7f76d64ff787a20abe737928626bf5bcb031788f9a7d1ca`) — fresh kit, builder session 84bd2eb3 + coordinator session 84ca7f4a, `--system-prompt ~/workspace/system/system_prompt.md` (uploaded), `--prompt-origin other --prompt-via "Muse" --prompt-file /tmp/prompt-quick-wren.txt`, `--harness muse-app --provider meta --model muse-spark-1.3 --effort default --mcp none`. NOTE: `--parent-session 87f320fc` DITOLAK kit (koordinator scheduled worker bukan spawn main chat) — pola quantum/emoji-market: tanpa parent-session, prompt-origin other.
 - Kit check (fresh kit, commit 354d1c7): **13 passed, 1 failed, 5 skipped, 5 at-submission** — transcripts_run_record PASS, thinking_reproduces 62.2% PASS, thinking_revised PASS, transcripts_recorded PASS, thinking_own_work PASS. FAIL hanya thinking_priced (0 usage rows; pola lama — **agen utama wajib re-bundle dengan `--muse-usage <file>`** dari muse.db untuk agent 84bd2eb3 + 84ca7f4a, lalu re-check sebelum submit). Bundle ini prep only, JANGAN disubmit apa adanya.
+- Final HEAD: 5df180451635d8c5b07b61b7b75605bc26a9089b (STATUS update on top of code commit 354d1c7; bundle + kit check ran against 354d1c7 — agen utama re-bundle dengan --muse-usage terhadap HEAD final sebelum submit)
 - No submit attempted (builder never submits; watch agent never submits).
 
 ## The line (127 characters)
